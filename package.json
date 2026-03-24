@@ -1,0 +1,14 @@
+{
+  "name": "mi-me-web",
+  "private": true,
+  "version": "1.0.0",
+  "description": "MI/ME fullstack messenger",
+  "scripts": {
+    "dev": "concurrently \"npm:dev --prefix backend\" \"npm:dev --prefix frontend\"",
+    "build": "npm run build --prefix backend && npm run build --prefix frontend",
+    "start": "npm run start --prefix backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
